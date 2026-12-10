@@ -4,7 +4,7 @@ description: Der InGrid Harvester erfasst Daten aus verschiedenen Quellen, speic
 ---
 # Harvester Benutzeroberfläche
 
-Diese Seite bietet einen Überblick über Bediehnung und Benutzeroberfläche vom Harvester. 
+Diese Seite bietet einen Überblick über Bedienung und Benutzeroberfläche vom Harvester. 
 
 <div class="grid cards" markdown>
 

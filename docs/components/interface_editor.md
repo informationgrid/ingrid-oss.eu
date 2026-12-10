@@ -29,7 +29,7 @@ Sie haben die Konfiguration bereits abgeschlossen? Diese Leitfaden könnten Sie 
 
     ---
 
-    Dieser Leitfaden begleitet Sie bei der Bediehnung der **OGC Records Schnittstelle**. 
+    Dieser Leitfaden begleitet Sie bei der Bedienung der **OGC Records Schnittstelle**. 
 
     [OGC Records Schnittstelle]({{ fix_url('guides/editor-api-ogc.md') }}){ .md-button }
 
@@ -37,7 +37,7 @@ Sie haben die Konfiguration bereits abgeschlossen? Diese Leitfaden könnten Sie 
 
     ---
 
-    Dieser Leitfaden begleitet Sie bei der Bediehnung der **CSW-T Schnittstelle**. 
+    Dieser Leitfaden begleitet Sie bei der Bedienung der **CSW-T Schnittstelle**. 
 
     [CSW-T Schnittstelle]({{ fix_url('guides/editor-api-cswt.md') }}){ .md-button }
 

@@ -51,7 +51,7 @@ Sie haben die Installation bereits abgeschlossen? Diese Leitfaden könnten Sie i
 
     Interesse an der **Benutzeroberfläche**?
 
-    Dieser Leitfaden bietet Einblicke in Bediehnung und Überwachung von Harvester-Prozessen.
+    Dieser Leitfaden bietet Einblicke in Bedienung und Überwachung von Harvester-Prozessen.
 
     [Benutzeroberfläche]({{ fix_url('guides/harvester-user-guide.md') }}){ .md-button }
 
