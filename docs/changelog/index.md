@@ -49,6 +49,42 @@ Das Interface-CSW wird nicht mehr weiterentwickelt und wird durch pyCSW abgelös
 
 <hr>
 
+
+
+## Version 8.5.3 <small>10.12.2026</small> { id="8.5.3" data-toc-label="8.5.3"}
+
+### Allgemein { id="8.5.3_changes_allgemein" }
+
+* :material-star:{ title="Feature" } Datensätze vom Typ "OpenData" werden über die Opensearch Schnittstelle nicht ausgegeben <br>[:octicons-link-external-16: REDMINE-9823](https://redmine.informationgrid.eu/issues/9823)
+
+### InGrid - IT Sicherheit { id="8.5.3_changes_ingrid_-_it_sicherheit" }
+
+* :material-star:{ title="Vorfall" } [SECURITY ISSUE] Tomcat - CVE-2026-101356 - HTTP2 <br>[:octicons-link-external-16: REDMINE-9671](https://redmine.informationgrid.eu/issues/9671)
+
+### Profil BASt { id="8.5.3_changes_profil_bast" }
+
+* :material-star:{ title="Feature" } KI-Anbindung im Editor <br>[:octicons-link-external-16: REDMINE-9063](https://redmine.informationgrid.eu/issues/9063)
+
+### Profil LUBW { id="8.5.3_changes_profil_lubw" }
+
+* :octicons-bug-16:{ title="Bug Fix" } Indizierung dauert lange <br>[:octicons-link-external-16: REDMINE-9200](https://redmine.informationgrid.eu/issues/9200)
+
+### Profil MetaVer { id="8.5.3_changes_profil_metaver" }
+
+* :material-star:{ title="Feature" } Editor: Schlagwort IZG-relevant als Merkmal anlegen <br>[:octicons-link-external-16: REDMINE-9364](https://redmine.informationgrid.eu/issues/9364)
+* :octicons-bug-16:{ title="Bug Fix" } Kartenclient: Erstelle PDF für Druck funktioniert nicht mehr <br>[:octicons-link-external-16: REDMINE-9759](https://redmine.informationgrid.eu/issues/9759)
+
+### Profil NUMIS { id="8.5.3_changes_profil_numis" }
+
+* :material-star:{ title="Feature" } Ausführung von JavaScript-Code über Beschriftungen im Kartenviewer möglich <br>[:octicons-link-external-16: REDMINE-9627](https://redmine.informationgrid.eu/issues/9627)
+
+### Profil UVP { id="8.5.3_changes_profil_uvp" }
+
+* :octicons-bug-16:{ title="Bug Fix" } Fehler beim Upload von Dokumenten im Verfahrensschritt "Unterrichtung über den Untersuchungsrahmen" <br>[:octicons-link-external-16: REDMINE-9750](https://redmine.informationgrid.eu/issues/9750)
+* :octicons-bug-16:{ title="Bug Fix" } Monitoring-Meldung unberechtigt, Synchronisationsproblem? <br>[:octicons-link-external-16: REDMINE-9805](https://redmine.informationgrid.eu/issues/9805)
+
+<hr>
+
 ## Version 8.5.2.1 <small>18.11.2026</small> { id="8.5.2.1" data-toc-label="8.5.2.1"}
 
 ### Profil UVP { id="8.5.2.1_changes_profil_uvp" }
