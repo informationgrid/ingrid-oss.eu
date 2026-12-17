@@ -31,6 +31,14 @@ Der iBus wird nicht mehr weiterentwickelt und wird funktional durch die InGrid-A
     * Funktionalität wird in 8.6.0 in InGrid-API integriert
 <hr>
 
+## Keycloak
+
+Mit der Aktualisierung auf Keycloak 26.8.2 und höher, muss eine Anpassung der Konfiguration innerhalb von Keycloak erfolgen. Im `editor`-Client muss unter `Client scopes` der Scope `kc-admin-api` hinzugefügt werden. Ansonsten startet der InGrid-Editor nicht, da die Verbindung zu Keycloak abgelehnt wird.
+
+Die Änderung muss nur bei Verwendung des original Keycloak-Images erfolgen. Das von uns bereitgestellte Image beinhaltet bereits die automatische Migration.
+
+Weitere Details im Abschnitt: **[Keycloak]({{ fix_url('components/keycloak.md#manuelle-installation') }})**
+
 ### Hinweise für die Aktualisierung&nbsp;⚠️
 
 
