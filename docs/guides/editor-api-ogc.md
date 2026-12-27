@@ -34,7 +34,7 @@ Folgende Formate werden unterstützt:
 ## Beispiel Request
 Beispiel für eine cURL-Anfrage für die OGC-Landing Page:
 ```
-curl --location 'https://ige-ng.informationgrid.eu/api/ogc'
+curl --location 'https://editor.informationgrid.eu/api/ogc'
      --header 'Authorization: Bearer eyJhbGciOiJSUzI1NiIsInZGMZvcm1hdGlvbmdyaWQuZXUvcmVhbG1zL3JpZCIs...'
 ```
 
@@ -55,7 +55,7 @@ Details bzgl. Bearer-Token-Abfrage finden Sie unter [Editor API Authentifizierun
 
 Eine ausführliche Dokumentation der Endpunkte ist über das **Swagger-UI** zu erreichen:
 
-https://ige-ng.informationgrid.eu/swagger-ui/index.html
+https://editor.informationgrid.eu/swagger-ui/index.html
 
 Im Kontext von InGrid gilt:
 

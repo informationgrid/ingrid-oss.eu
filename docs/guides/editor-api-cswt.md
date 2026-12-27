@@ -27,7 +27,7 @@ Der [InGrid Editor]({{ fix_url('components/editor.md') }}) verfügt über eine *
 Im Folgenden sehen Sie ein Beispiel für eine cURL POST Request:
 
 ```
-curl --location 'https://ige-ng.informationgrid.eu/api/cswt?SERVICE=CSW&REQUEST=Transaction&catalog=my-ingrid' 
+curl --location 'https://editor.informationgrid.eu/api/cswt?SERVICE=CSW&REQUEST=Transaction&catalog=my-ingrid' 
 --header 'Content-Type: application/xml' 
 --header 'Authorization: Bearer eyJhbGciOiJSUzI1NiIsInZGMZvcm1hdGlvbmdyaWQuZXUvcmVhbG1zL3JpZCIs...' 
 --data-raw '<?xml version="1.0" encoding="UTF-8"?>
@@ -152,7 +152,7 @@ Schlägt eine Validierung fehl, antwortet die Schnittstelle mit einem HTTP-Fehle
 
 Eine ausführliche Dokumentation der Endpunkte ist über das **Swagger-UI** zu erreichen:
 
-https://ige-ng.informationgrid.eu/swagger-ui/index.html
+https://editor.informationgrid.eu/swagger-ui/index.html
 
 | Method | Type  | Description                                                                                                                                            |
 | ------ | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
